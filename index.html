@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>活力体育 HUOLI SPORTS｜大型员工主题活动数智化引擎</title>
+  <meta name="description" content="深圳市活力体育发展有限公司——专业大型员工主题活动服务商，提供活力趣运动、运动嘉年华、水上趣运动、浮动式趣运动、家庭同乐日、极速寻宝、户外历奇运动、传统体育赛事八大解决方案。" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="energy-canvas" aria-hidden="true"></canvas>
+  <div class="ambient ambient-a" aria-hidden="true"></div>
+  <div class="ambient ambient-b" aria-hidden="true"></div>
+  <div id="cursor-glow" aria-hidden="true"></div>
+
+  <!-- NAV -->
+  <header class="site-header" id="site-header">
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="活力体育首页">
+        <img src="assets/logo.png" alt="活力体育 HUOLI SPORTS" class="brand-logo" />
+      </a>
+      <nav class="nav-links" id="nav-links" aria-label="主导航">
+        <a href="#top" class="active">首页</a>
+        <a href="#about">关于我们</a>
+        <a href="#services">服务项目</a>
+        <a href="#engine">核心能力</a>
+        <a href="#scenes">场景实况</a>
+        <a href="#process">服务流程</a>
+        <a href="#contact">联系我们</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-primary btn-sm"><span>获取定制方案</span><i class="arrow">↗</i></a>
+        <button class="menu-toggle" id="menu-toggle" aria-label="展开菜单" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow reveal">
+            <span class="pulse-dot"></span>
+            <span>HUOLI SPORTS · 2004 — 2026</span>
+            <span class="eyebrow-divider"></span>
+            <span>深圳 · 服务全国</span>
+          </div>
+          <h1 class="reveal" style="--d:.08s">
+            让团队能量<br />
+            <span class="gradient-text">被世界看见</span>
+          </h1>
+          <p class="hero-slogan reveal" style="--d:.16s">「有活力，让世界变成我们的舞台」</p>
+          <p class="hero-desc reveal" style="--d:.22s">
+            20 余年专注大型员工主题活动，以自研项目、专业执行与全域安全管控，
+            为企业构建从创意到落地的团队活力解决方案。
+          </p>
+          <div class="hero-cta reveal" style="--d:.3s">
+            <a href="#services" class="btn btn-primary"><span>探索八大服务</span><i class="arrow">→</i></a>
+            <a href="#contact" class="btn btn-ghost"><span>预约方案顾问</span><i class="arrow">↗</i></a>
+          </div>
+          <div class="hero-meta reveal" style="--d:.38s">
+            <span class="meta-item"><b>01</b> 大型活动全案策划</span>
+            <span class="meta-item"><b>02</b> 自主知识产权器材</span>
+            <span class="meta-item"><b>03</b> 跨城市同步执行</span>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" style="--d:.2s">
+          <div class="visual-frame">
+            <div class="corner tl"></div><div class="corner tr"></div>
+            <div class="corner bl"></div><div class="corner br"></div>
+            <div class="visual-img-wrap">
+              <img src="assets/official/7573bbfaca42463aa51270994d71d943.jpg" alt="活力体育大型团队主题活动现场" />
+              <div class="visual-scan"></div>
+            </div>
+            <div class="hud hud-top">
+              <span class="hud-label">LIVE FIELD / EVENT ENGINE</span>
+              <span class="hud-status"><i></i> READY</span>
+            </div>
+            <div class="hud hud-bottom">
+              <span>SYSTEM // TEAM ENERGY</span>
+              <span>8 CORE MODULES</span>
+            </div>
+          </div>
+          <div class="float-card float-card-1">
+            <span class="fc-label">单场最高承载</span>
+            <strong>10,000<small>+ 人次</small></strong>
+          </div>
+          <div class="float-card float-card-2">
+            <span class="fc-label">自研项目 / 知识产权</span>
+            <strong>100<small>+ 项</small></strong>
+          </div>
+        </div>
+      </div>
+      <a href="#story" class="scroll-cue" aria-label="向下滚动">
+        <span>SCROLL TO EXPLORE</span>
+        <i></i>
+      </a>
+    </section>
+
+    <!-- STICKY SCROLL STORY · Apple-style scroll-driven narrative -->
+    <section class="story" id="story" aria-label="品牌实力滚动叙事">
+      <div class="story-stage">
+        <div class="story-media" aria-hidden="true">
+          <div class="story-img" data-layer="0" style="background-image:url('assets/svc-01.jpg')"></div>
+          <div class="story-img" data-layer="1" style="background-image:url('assets/svc-03.jpg')"></div>
+          <div class="story-img" data-layer="2" style="background-image:url('assets/svc-02.jpg')"></div>
+          <div class="story-scrim"></div>
+        </div>
+        <div class="container story-inner">
+          <div class="story-top">
+            <span class="kicker">// SCROLL-DRIVEN STORY</span>
+            <span class="story-counter"><b id="story-index">01</b><i>/</i>03</span>
+          </div>
+          <div class="story-slides">
+            <article class="story-slide" data-i="0">
+              <span class="story-num">01 · 专注</span>
+              <h2>二十年，<br /><span>让团队真正动起来</span></h2>
+              <p>成立于 2004 年，专注大型员工主题活动全案策划执行。从创意研发到现场落地，让每一位员工都成为主角。</p>
+            </article>
+            <article class="story-slide" data-i="1">
+              <span class="story-num">02 · 掌控</span>
+              <h2>五维安全，<br /><span>每一环都可预期</span></h2>
+              <p>清洁检修、项目研发、活动编排、现场把控、保护措施逐级把关，让水上与大型户外活动安心绽放。</p>
+            </article>
+            <article class="story-slide" data-i="2">
+              <span class="story-num">03 · 规模</span>
+              <h2>万人现场，<br /><span>依然从容有序</span></h2>
+              <p>深圳总部联动多地分支机构，单次可承接 5000 人以上团体，单场最高服务超 10,000 人次。</p>
+            </article>
+          </div>
+          <div class="story-rail"><span id="story-bar"></span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats-band" id="stats">
+      <div class="container stats-grid">
+        <div class="stat reveal"><span class="stat-num" data-count="2000" data-suffix="+">2,000+</span><span class="stat-label">累计承办活动</span></div>
+        <div class="stat reveal" style="--d:.08s"><span class="stat-num" data-count="1000" data-suffix="万+">1,000万+</span><span class="stat-label">累计服务人次</span></div>
+        <div class="stat reveal" style="--d:.16s"><span class="stat-num" data-count="100" data-suffix="+">100+</span><span class="stat-label">创作 / 研发项目</span></div>
+        <div class="stat reveal" style="--d:.24s"><span class="stat-num" data-count="5000" data-suffix="+">5,000+</span><span class="stat-label">单次可承接规模</span></div>
+      </div>
+      <p class="stats-note">* 以上为企业公开宣传口径数据</p>
+    </section>
+
+    <!-- ABOUT / COMPANY -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="kicker">// ABOUT HUOLI SPORTS</span>
+            <h2>关于活力体育<span class="dot">.</span></h2>
+          </div>
+          <p>专业大型员工主题活动服务商，成立于 2004 年，二十余载只专注一件事：让团队更有凝聚力。<em class="head-hint">点选年份与文化卡片，互动探索我们的初心与成长</em></p>
+        </div>
+
+        <div class="about-manifesto reveal">
+          <div class="about-manifesto-copy">
+            <span class="about-badge"><i></i> SINCE 2004 · 深圳 · 服务全国</span>
+            <h3>释放活力<span class="dot">，</span>增强凝聚力</h3>
+            <p class="about-mission">「提升团队凝聚力，助力企业团队成长」——这是活力体育自成立起从未改变的初心。</p>
+            <p class="about-intro">活力体育成立于 2004 年，拥有高端客户服务经验与八大创意精品服务项目。从企业实际需求出发，以创意先行、时尚化角度、趣味化路径，为企业提供一整套员工主题活动解决方案，展现全新现代企业团队文化风貌，真正做到娱乐、体育、企业凝聚力三位一体。</p>
+            <div class="about-info-chips">
+              <button type="button" class="about-copy-btn" data-copy="0755-6127-6007">服务专线 0755-6127-6007 <em>复制</em></button>
+              <button type="button" class="about-copy-btn" data-copy="深圳市宝安区新安街道138号中粮031创意园D栋">深圳市宝安区新安街道138号中粮031创意园D栋 <em>复制</em></button>
+            </div>
+          </div>
+          <div class="about-manifesto-visual" id="about-visual">
+            <img src="assets/official/c9612a870f194506991ced3232fec402.jpg" alt="活力体育大型员工主题活动实景" loading="lazy" />
+            <div class="about-visual-card"><b>20+</b><span>年深耕大型员工主题活动</span></div>
+            <div class="about-visual-stamp">HUOLI<br>SPORTS<em>2004 — 2026</em></div>
+          </div>
+        </div>
+
+        <div class="about-timeline reveal" id="about-timeline">
+          <div class="about-tl-head">
+            <div><span class="kicker">// MILESTONES · 互动时间轴</span><h3>二十年，一步步走到今天</h3></div>
+            <div class="about-tl-progress"><span id="about-tl-bar"></span></div>
+          </div>
+          <div class="about-tl-tabs" id="about-tl-tabs" role="tablist" aria-label="发展历程年份"></div>
+          <div class="about-tl-panel" id="about-tl-panel">
+            <div class="about-tl-media"><img id="about-tl-img" alt="发展历程实景" /></div>
+            <div class="about-tl-body">
+              <span class="about-tl-year" id="about-tl-year"></span>
+              <h4 id="about-tl-title"></h4>
+              <ul id="about-tl-list"></ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-culture reveal" id="about-culture">
+          <div class="about-culture-stage" aria-live="polite">
+            <span class="kicker" id="about-culture-kicker">// MISSION · 企业使命</span>
+            <p id="about-culture-quote">释放活力，增强凝聚力。</p>
+            <span class="about-culture-sub" id="about-culture-sub">有活力，让世界变成我们的舞台</span>
+          </div>
+          <div class="about-culture-grid" id="about-culture-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="kicker">// 08 CORE MODULES</span>
+            <h2>八大主题引擎<span class="dot">.</span></h2>
+          </div>
+          <p>覆盖陆地、水上、户外与亲子全场景，项目说明均取自活力体育官网官方介绍。<em class="head-hint">点击任意主题卡片 → 查看项目详情与该类型真实案例档案</em></p>
+        </div>
+        <div class="filter-bar reveal" id="service-filters" role="tablist" aria-label="服务分类">
+          <button class="chip active" data-filter="all">全部项目 <em>08</em></button>
+          <button class="chip" data-filter="arena">活力竞技</button>
+          <button class="chip" data-filter="creative">创意主题</button>
+          <button class="chip" data-filter="outdoor">户外探索</button>
+        </div>
+        <div class="service-grid" id="service-grid">
+          <article class="service-card reveal" data-cat="arena">
+            <div class="card-bg" style="background-image:url('assets/svc-01.jpg')" aria-hidden="true"></div>
+            <div class="card-top"><span class="card-index">01</span><span class="card-tag">趣味运动会</span></div>
+            <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="16" stroke="currentColor" stroke-width="2"/><path d="M12 18h24M12 30h24M24 8v32" stroke="currentColor" stroke-width="1.5" opacity=".6"/><circle cx="24" cy="24" r="4" fill="currentColor"/></svg></div>
+            <h3>活力趣运动</h3>
+            <p class="card-official">以团队项目为主，能提升员工凝聚力、参与率高的员工主题活动模式。</p>
+            <div class="card-ext"><span>项目延展</span>融合体育、文化与娱乐，自研器材 + 专业主持执行，可按人数与企业文化定制赛制。</div>
+            <a href="#contact" class="card-link">获取方案 <i>→</i></a>
+          </article>
+          <article class="service-card reveal" style="--d:.05s" data-cat="creative">
+            <div class="card-bg" style="background-image:url('assets/svc-02.jpg')" aria-hidden="true"></div>
+            <div class="card-top"><span class="card-index">02</span><span class="card-tag">综合嘉年华</span></div>
+            <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><path d="M8 38V22M18 38V14M28 38V26M38 38V10" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M4 38h40" stroke="currentColor" stroke-width="2" opacity=".6"/><circle cx="38" cy="10" r="3" fill="currentColor"/></svg></div>
+            <h3>运动嘉年华</h3>
+            <p class="card-official">以团队运动项目为主，结合吃喝玩乐为一体，覆盖多种人群的综合大型活动模式。</p>
+            <div class="card-ext"><span>项目延展</span>开幕式 + 分区游园 + 团队竞赛一体化，兼顾多年龄层与大型场地统筹。</div>
+            <a href="#contact" class="card-link">获取方案 <i>→</i></a>
+          </article>
+          <article class="service-card reveal" style="--d:.1s" data-cat="arena">
+            <div class="card-bg" style="background-image:url('assets/svc-03.jpg')" aria-hidden="true"></div>
+            <div class="card-top"><span class="card-index">03</span><span class="card-tag">夏季限定</span></div>
+            <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><path d="M5 30c4 0 4-4 8-4s4 4 8 4 4-4 8-4 4 4 8 4 4-4 6-4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M8 38c4 0 4-4 8-4s4 4 8 4 4-4 8-4 4 4 8 4" stroke="currentColor" stroke-width="2" opacity=".55" stroke-linecap="round"/><circle cx="24" cy="14" r="5" stroke="currentColor" stroke-width="2"/></svg></div>
+            <h3>水上趣运动</h3>
+            <p class="card-official">以水上团队项目为主，提升内部员工凝聚力、参与率高的员工主题活动模式，适合夏天举行。</p>
+            <div class="card-ext"><span>项目延展</span>从清洁检修、项目研发、活动编排、现场把控、保护措施五维严控安全。</div>
+            <a href="#contact" class="card-link">获取方案 <i>→</i></a>
+          </article>
+          <article class="service-card reveal" style="--d:.15s" data-cat="creative">
+            <div class="card-bg" style="background-image:url('assets/svc-04.jpg')" aria-hidden="true"></div>
+            <div class="card-top"><span class="card-index">04</span><span class="card-tag">创新基地</span></div>
+            <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><rect x="6" y="24" width="36" height="14" rx="2" stroke="currentColor" stroke-width="2"/><path d="M10 24V12l14-5 14 5v12" stroke="currentColor" stroke-width="2"/><path d="M18 24v14M30 24v14" stroke="currentColor" stroke-width="1.5" opacity=".5"/></svg></div>
+            <h3>浮动式趣运动</h3>
+            <p class="card-official">前所未有的团建新体验</p>
+            <div class="card-ext"><span>项目延展</span>创新开发浮动式团建模式，在深圳打造由泳池改造的主题团建基地，室内外自由组合。</div>
+            <a href="#contact" class="card-link">获取方案 <i>→</i></a>
+          </article>
+          <article class="service-card reveal" data-cat="creative">
+            <div class="card-bg" style="background-image:url('assets/svc-05.jpg')" aria-hidden="true"></div>
+            <div class="card-top"><span class="card-index">05</span><span class="card-tag">企业家庭日</span></div>
+            <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><circle cx="16" cy="16" r="5" stroke="currentColor" stroke-width="2"/><circle cx="32" cy="16" r="5" stroke="currentColor" stroke-width="2"/><circle cx="24" cy="30" r="4" stroke="currentColor" stroke-width="2"/><path d="M7 40c0-6 4-9 9-9s9 3 9 9M23 40c0-6 4-9 9-9s9 3 9 9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div>
+            <h3>家庭同乐日</h3>
+            <p class="card-official">以家庭成员为主，集合家庭协作，个人游乐的温馨活动模式。</p>
+            <div class="card-ext"><span>项目延展</span>亲子协作与个人游乐双线设计，让企业关怀延伸至员工家人。</div>
+            <a href="#contact" class="card-link">获取方案 <i>→</i></a>
+          </article>
+          <article class="service-card reveal" style="--d:.05s" data-cat="creative">
+            <div class="card-bg" style="background-image:url('assets/svc-06.jpg')" aria-hidden="true"></div>
+            <div class="card-top"><span class="card-index">06</span><span class="card-tag">线上线下融合</span></div>
+            <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><path d="M24 6l14 8v10c0 9-6 15-14 18-8-3-14-9-14-18V14l14-8z" stroke="currentColor" stroke-width="2"/><path d="M18 24l4 4 9-10" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <h3>极速寻宝</h3>
+            <p class="card-official">虚拟与现实互动，线上与线下结合，适合景区、园区，可主题化定制的趣味定向活动模式。</p>
+            <div class="card-ext"><span>项目延展</span>AR / 小程序任务与线下打卡联动，按企业主题定制任务剧情。</div>
+            <a href="#contact" class="card-link">获取方案 <i>→</i></a>
+          </article>
+          <article class="service-card reveal" style="--d:.1s" data-cat="outdoor">
+            <div class="card-bg" style="background-image:url('assets/svc-07.jpg')" aria-hidden="true"></div>
+            <div class="card-top"><span class="card-index">07</span><span class="card-tag">自然有氧</span></div>
+            <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><path d="M4 38l12-18 8 10 6-8 14 16H4z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="34" cy="12" r="4" stroke="currentColor" stroke-width="2"/></svg></div>
+            <h3>户外历奇运动</h3>
+            <p class="card-official">主打有氧运动，亲近大自然的徒步、路跑、登山、骑行、溯溪等活动形式。</p>
+            <div class="card-ext"><span>项目延展</span>多难度线路与保障预案，城市与山海场景均可落地执行。</div>
+            <a href="#contact" class="card-link">获取方案 <i>→</i></a>
+          </article>
+          <article class="service-card reveal" style="--d:.15s" data-cat="arena">
+            <div class="card-bg" style="background-image:url('assets/svc-08.jpg')" aria-hidden="true"></div>
+            <div class="card-top"><span class="card-index">08</span><span class="card-tag">专业竞技</span></div>
+            <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><path d="M10 10h28v10c0 7-6 12-14 12S10 27 10 20V10z" stroke="currentColor" stroke-width="2"/><path d="M18 36v5M30 36v5M14 41h20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M10 14H5v5c0 3 2 5 5 5M38 14h5v5c0 3-2 5-5 5" stroke="currentColor" stroke-width="1.8"/></svg></div>
+            <h3>传统体育赛事</h3>
+            <p class="card-official">以田径、球类、拔河等传统体育赛事为主的竞技类比赛。</p>
+            <div class="card-ext"><span>项目延展</span>配备专业裁判与教练，支持跨城市、多赛区同步执行。</div>
+            <a href="#contact" class="card-link">获取方案 <i>→</i></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ENGINE / ADVANTAGE -->
+    <section class="section engine-section" id="engine">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="kicker">// SYSTEM ARCHITECTURE</span>
+            <h2>把「办活动」变成<span class="gradient-text">一套可控系统</span></h2>
+          </div>
+          <p>从器材研发到全域执行，活力体育以标准化流程与自主知识产权，确保每一场万人级活动稳定交付。</p>
+        </div>
+        <div class="engine-grid">
+          <div class="engine-main reveal">
+            <div class="engine-terminal">
+              <div class="terminal-bar"><span></span><span></span><span></span><em>huoli://delivery-engine</em></div>
+              <div class="terminal-body">
+                <div class="term-line"><span class="term-key">IP_CORE</span><span>3 项作品登记证书 · 3 项外观设计专利</span><b class="ok">VERIFIED</b></div>
+                <div class="term-line"><span class="term-key">SAFETY</span><span>清洁检修 / 项目研发 / 活动编排 / 现场把控 / 保护措施</span><b class="ok">5-LAYER</b></div>
+                <div class="term-line"><span class="term-key">DEPLOY</span><span>深圳总部 + 多地分支机构 · 跨区域同步执行</span><b class="ok">NATIONWIDE</b></div>
+                <div class="term-line"><span class="term-key">DIGITAL</span><span>线上 + 线下一体化员工运动团建模式</span><b class="ok">ONLINE</b></div>
+                <div class="term-line"><span class="term-key">SCALE</span><span>单次可承接 5000 人以上团体 · 单场最高超 10000 人次</span><b class="ok">SCALED</b></div>
+              </div>
+            </div>
+            <div class="engine-caption">
+              <strong>自主研发 · 自主知识产权</strong>
+              <p>「火锅」「主题拼字」「几个萝卜几个坑」「围魏救赵」等团队游戏道具为自主研发，拥有作品登记与外观设计专利。</p>
+            </div>
+          </div>
+          <div class="engine-side">
+            <div class="ability-card reveal" style="--d:.08s">
+              <span class="ability-num">A+</span>
+              <h3>五维安全管控</h3>
+              <p>水上及大型户外项目按清洁检修、项目研发、活动编排、现场把控、保护措施五个维度逐级把关。</p>
+            </div>
+            <div class="ability-card reveal" style="--d:.16s">
+              <span class="ability-num">24H</span>
+              <h3>全流程项目统筹</h3>
+              <p>需求沟通 → 方案设计 → 执行落地 → 效果评估，专属团队全程跟进，活动复盘与数据化总结。</p>
+            </div>
+            <div class="ability-card reveal" style="--d:.24s">
+              <span class="ability-num">∞</span>
+              <h3>主题定制能力</h3>
+              <p>结合企业文化和年度主题，定制专属视觉、道具、赛制与线上线下互动玩法，100+ 自研项目灵活组合。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCENES -->
+    <section class="section" id="scenes">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="kicker">// FIELD GALLERY</span>
+            <h2>现场，才是<span class="gradient-text">最好的答案</span></h2>
+          </div>
+          <p>从绿茵场到城市天际线，从水上竞技到山海徒步，每一次集结都是团队能量的一次释放。以下均为活力体育官方抖音活动实况，点击可全屏观看。</p>
+        </div>
+        <div class="scene-grid">
+          <figure class="scene-card scene-lg reveal" data-scene="华润置地 · 2025「华彩杯」职工运动会" data-video="assets/videos/stadium.mp4" data-img="assets/videos/posters/stadium.jpg">
+            <video src="assets/videos/stadium.mp4" poster="assets/videos/posters/stadium.jpg" muted loop playsinline preload="none" aria-label="华润置地华彩杯职工运动会官方实况"></video>
+            <span class="scene-live"><i></i> LIVE 实况</span>
+            <figcaption><span class="scene-tag">华润置地 · 华彩杯</span><h3>万人主场 · 荣耀集结</h3><i>↗</i></figcaption>
+          </figure>
+          <figure class="scene-card reveal" style="--d:.06s" data-scene="2026「科技有你 AI鹏城」家庭日" data-video="assets/videos/family-day.mp4" data-img="assets/videos/posters/family-day.jpg">
+            <video src="assets/videos/family-day.mp4" poster="assets/videos/posters/family-day.jpg" muted loop playsinline preload="none" aria-label="AI鹏城家庭日活动官方实况"></video>
+            <span class="scene-live"><i></i> LIVE 实况</span>
+            <figcaption><span class="scene-tag">AI鹏城 · 家庭日</span><h3>温馨同行 · 爱在现场</h3><i>↗</i></figcaption>
+          </figure>
+          <figure class="scene-card reveal" style="--d:.12s" data-scene="平安力量 · 46城越野跑全国总决赛" data-video="assets/videos/marathon.mp4" data-img="assets/videos/posters/marathon.jpg">
+            <video src="assets/videos/marathon.mp4" poster="assets/videos/posters/marathon.jpg" muted loop playsinline preload="none" aria-label="平安力量46城越野跑全国总决赛官方实况"></video>
+            <span class="scene-live"><i></i> LIVE 实况</span>
+            <figcaption><span class="scene-tag">平安集团 · 46城越野跑</span><h3>向城市奔跑 · 一起出发</h3><i>↗</i></figcaption>
+          </figure>
+          <figure class="scene-card reveal" data-scene="活力体育 · 水上趣运动" data-video="assets/videos/dragon-boat.mp4" data-img="assets/videos/posters/dragon-boat.jpg">
+            <video src="assets/videos/dragon-boat.mp4" poster="assets/videos/posters/dragon-boat.jpg" muted loop playsinline preload="none" aria-label="活力体育水上趣运动官方实况"></video>
+            <span class="scene-live"><i></i> LIVE 实况</span>
+            <figcaption><span class="scene-tag">水上趣运动 · 官方实况</span><h3>乘风破浪 · 夏日限定</h3><i>↗</i></figcaption>
+          </figure>
+          <figure class="scene-card reveal" style="--d:.06s" data-scene="招商银行 · 职工趣味运动会" data-video="assets/videos/carnival.mp4" data-img="assets/videos/posters/carnival.jpg">
+            <video src="assets/videos/carnival.mp4" poster="assets/videos/posters/carnival.jpg" muted loop playsinline preload="none" aria-label="招商银行职工趣味运动会官方实况"></video>
+            <span class="scene-live"><i></i> LIVE 实况</span>
+            <figcaption><span class="scene-tag">招商银行 · 趣味运动会</span><h3>并肩上场 · 一起出彩</h3><i>↗</i></figcaption>
+          </figure>
+        </div>
+        <p class="gallery-note">* 以上实况视频均取自「活力体育」官方抖音号（抖音号 1119021002）公开活动作品，涵盖华润置地、平安集团、招商银行等客户现场；点击卡片进入全屏播放，更多案例请点击「八大主题引擎」。</p>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="section process-section" id="process">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="kicker">// DELIVERY PROTOCOL</span>
+            <h2>四步交付<span class="dot">.</span></h2>
+          </div>
+          <p>标准化项目管线，让大型活动从创意构想到现场落地全程可预期、可管控、可复盘。</p>
+        </div>
+        <div class="process-track">
+          <div class="process-line reveal"><span></span></div>
+          <div class="process-grid">
+            <div class="step reveal"><span class="step-num">01</span><h3>需求沟通</h3><p>深入了解企业需求、活动目标与参与人群</p></div>
+            <div class="step reveal" style="--d:.1s"><span class="step-num">02</span><h3>方案设计</h3><p>量身定制活动方案，匹配预算与场地条件</p></div>
+            <div class="step reveal" style="--d:.2s"><span class="step-num">03</span><h3>执行落地</h3><p>专业团队全程执行，确保活动顺利进行</p></div>
+            <div class="step reveal" style="--d:.3s"><span class="step-num">04</span><h3>效果评估</h3><p>活动复盘与数据分析，持续优化服务品质</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CLIENTS -->
+    <section class="clients-band">
+      <div class="container">
+        <div class="clients-head reveal"><span class="kicker">// TRUSTED BY</span><span>服务过众多大型企业及机关单位（部分公开报道客户）</span></div>
+        <div class="marquee" aria-label="客户名单">
+          <div class="marquee-track">
+            <span>华为</span><span>平安集团</span><span>沃尔玛（中国）</span><span>微软（亚太）</span><span>三星半导体</span><span>毕马威</span><span>万科</span><span>华润置地</span><span>中国人寿</span><span>交通银行</span><span>光大银行</span><span>达能</span><span>日立</span><span>本田</span>
+            <span>华为</span><span>平安集团</span><span>沃尔玛（中国）</span><span>微软（亚太）</span><span>三星半导体</span><span>毕马威</span><span>万科</span><span>华润置地</span><span>中国人寿</span><span>交通银行</span><span>光大银行</span><span>达能</span><span>日立</span><span>本田</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact-section" id="contact">
+      <div class="container contact-panel reveal">
+        <div class="contact-info">
+          <span class="kicker">// START A PROJECT</span>
+          <h2>下一场<span class="gradient-text">高光时刻</span><br />从这里开始</h2>
+          <p>留下活动需求，方案顾问将结合人数、场地与预算，为您提供一整套员工主题活动解决方案。</p>
+          <div class="contact-list">
+            <div><span>咨询电话</span><a href="tel:13316550903">133 1655 0903</a></div>
+            <div><span>商务邮箱</span><a href="mailto:sales@szhlyt.com">sales@szhlyt.com</a></div>
+            <div><span>公司总部</span><p>深圳市宝安区新安街道洪浪社区20区中粮公华项目D栋201</p></div>
+            <div><span>官方网站</span><a href="https://www.huolitiyu.com" target="_blank" rel="noopener">www.huolitiyu.com</a></div>
+          </div>
+        </div>
+        <form class="contact-form" id="inquiry-form" novalidate>
+          <div class="form-title"><span class="pulse-dot"></span> PROJECT BRIEF / 需求快速录入</div>
+          <div class="form-row">
+            <label>您的称呼<input type="text" name="name" placeholder="如：张经理" required /></label>
+            <label>企业名称<input type="text" name="company" placeholder="请输入公司名称" required /></label>
+          </div>
+          <div class="form-row">
+            <label>预计参与人数<select name="scale"><option value="">请选择规模</option><option>100 人以内</option><option>100 - 500 人</option><option>500 - 2000 人</option><option>2000 人以上</option></select></label>
+            <label>意向项目<select name="module"><option value="">请选择服务</option><option>活力趣运动</option><option>运动嘉年华</option><option>水上趣运动</option><option>浮动式趣运动</option><option>家庭同乐日</option><option>极速寻宝</option><option>户外历奇运动</option><option>传统体育赛事</option></select></label>
+          </div>
+          <label>联系方式<input type="text" name="contact" placeholder="手机号或邮箱" required /></label>
+          <label>补充需求<textarea name="note" rows="3" placeholder="活动城市、期望时间、主题想法等（选填）"></textarea></label>
+          <button type="submit" class="btn btn-primary btn-full"><span>生成需求并发送邮件</span><i class="arrow">↗</i></button>
+          <p class="form-hint" id="form-hint">提交后将唤起本地邮件客户端，预填内容发至 sales@szhlyt.com。</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand"><img src="assets/logo.png" alt="活力体育 HUOLI SPORTS" class="footer-logo" /><span>HUOLI SPORTS · 有活力，让世界变成我们的舞台</span></div>
+      <div class="footer-meta">
+        <span>深圳市活力体育发展有限公司 · 粤ICP备14046255号-1</span>
+        <span>本页面为官网视觉改版设计稿 · 企业信息与案例实景均来自官网公开资料</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- SEAMLESS SHARED-ELEMENT + RELAY TRANSITION -->
+  <!-- ENERGY PORTAL TRANSITION -->
+  <div class="portal" id="portal" aria-hidden="true">
+    <div class="portal-image" id="portal-image"></div>
+    <div class="portal-bloom"></div>
+    <div class="portal-flash" id="portal-flash"></div>
+    <div class="portal-ring" id="portal-ring"></div>
+  </div>
+
+  <!-- CASE ARCHIVE (full-screen immersive) -->
+  <div class="case-gallery" id="case-gallery" role="dialog" aria-modal="true" aria-label="分类活动案例档案" hidden>
+    <div class="cg-bg" id="cg-bg" aria-hidden="true"></div>
+    <div class="cg-grain" aria-hidden="true"></div>
+    <header class="cg-bar">
+      <div class="cg-brand"><img src="assets/logo.png" alt="活力体育" /><span>案例档案 / CASE ARCHIVE</span></div>
+      <div class="cg-bar-mid"><span id="cg-code">01</span><b id="cg-name">活力趣运动</b><em id="cg-en">ENERGY GAMES</em></div>
+      <div class="cg-actions">
+        <button class="cg-mode" id="cg-mode" type="button">▦ 网格总览</button>
+        <button class="cg-close" id="cg-close" type="button" aria-label="关闭案例档案">✕</button>
+      </div>
+    </header>
+    <div class="cg-hero">
+      <div class="cg-hero-inner">
+        <span class="cg-kicker" id="cg-kicker">CASE ARCHIVE / 01</span>
+        <h2 id="cg-title">活力趣运动</h2>
+        <p id="cg-desc"></p>
+        <ul class="cg-points" id="cg-points"></ul>
+        <button class="cg-brief-toggle" id="cg-brief-toggle" type="button">▤ 查看官网项目详情</button>
+      </div>
+      <span class="cg-count" id="cg-count"><b>05</b> 组实景案例</span>
+    </div>
+    <div class="cg-body" id="cg-body">
+        <div class="cg-brief" id="cg-brief" role="dialog" aria-label="官网项目详情" hidden>
+          <button class="cg-brief-close" id="cg-brief-close" type="button" aria-label="关闭官网项目详情">✕</button>
+          <div class="cg-brief-media"><img id="cg-brief-img" alt="官网服务项目实景" /></div>
+          <div class="cg-brief-content">
+            <span class="cg-brief-kicker">OFFICIAL PROJECT BRIEF · 官网项目详情</span>
+            <h3 id="cg-brief-title"></h3>
+            <p class="cg-brief-origin" id="cg-brief-origin"></p>
+            <p class="cg-brief-text" id="cg-brief-text"></p>
+            <div class="cg-brief-meta" id="cg-brief-meta"></div>
+            <div class="cg-brief-flow">
+              <span>官方服务流程</span>
+              <ol><li><b>01</b> 需求沟通</li><li><b>02</b> 方案设计</li><li><b>03</b> 执行落地</li><li><b>04</b> 效果评估</li></ol>
+            </div>
+          </div>
+        </div>
+        <div class="cg-viewer" id="cg-viewer">
+          <div class="cg-stage" id="cg-stage">
+            <img id="cg-main-img" alt="" />
+            <video id="cg-video" playsinline loop muted preload="none"></video>
+            <div class="cg-stage-scrim"></div>
+            <button class="cg-media-toggle" id="cg-media-toggle" type="button" aria-label="切换实况视频">▶ 实况视频</button>
+            <button class="cg-nav prev" id="cg-prev" type="button" aria-label="上一个案例">‹</button>
+            <button class="cg-nav next" id="cg-next" type="button" aria-label="下一个案例">›</button>
+          <div class="cg-caption">
+            <span class="cg-case-tag" id="cg-case-tag"></span>
+            <h3 id="cg-case-title"></h3>
+            <p id="cg-case-desc"></p>
+          </div>
+          <div class="cg-stage-progress"><span id="cg-stage-bar"></span></div>
+        </div>
+        <aside class="cg-list" id="cg-list" aria-label="案例缩略图列表"></aside>
+      </div>
+      <div class="cg-grid" id="cg-grid" hidden></div>
+    </div>
+    <footer class="cg-foot">
+      <span>← → 切换案例 · 查看官网项目详情 / 分类实况视频 · ESC 关闭</span>
+      <button class="btn btn-primary cg-cta" id="cg-cta" type="button">获取同类方案 <i>↗</i></button>
+    </footer>
+  </div>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="场景实况预览" hidden>
+    <button class="lightbox-close" id="lightbox-close" aria-label="关闭">✕</button>
+    <img id="lightbox-img" src="" alt="" />
+    <video id="lightbox-video" src="" controls playsinline preload="none" hidden></video>
+    <p id="lightbox-caption"></p>
+  </div>
+
+  <script src="cases.js"></script>
+  <script src="about.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
